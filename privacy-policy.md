@@ -1,6 +1,6 @@
 # Privacy Policy
 
-## Effective Date: January 1, 2026
+## Effective Date: December 29, 2026
 
 This Privacy Policy describes how HealthRecord ("we", "us", or "our") collects, uses, and protects your information when you use our mobile application (the "App").
 
@@ -18,6 +18,9 @@ With your explicit consent, our App may access and store:
 - Blood pressure readings
 - Time stamps and notes associated with measurements
 - Target ranges and health goals
+
+### Camera and Photos
+If you use the photo scan feature, you can take a photo with the camera or choose one from your photo library so the App can read the blood pressure or blood glucose value shown on your meter. The photo is processed only on your device. It is not uploaded, shared, or saved by the App. Only the readings you choose to save are kept. Camera access is optional, and you can turn it off at any time in your device settings.
 
 ### Payment and Subscription Information
 If you choose to subscribe to our premium services, we may collect:
@@ -90,4 +93,4 @@ If you have any questions about this Privacy Policy, please contact us at:
 
 ---
 
-*This privacy policy was last updated on January 1, 2026*
+*This privacy policy was last updated on December 29, 2026*
